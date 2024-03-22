@@ -1,5 +1,6 @@
 # Welcome to the Sehome Hill Arboretum Website Artist Page about Ella Higginson!
 ##  How Ella Higginson Contributed to Sehome Hill’s Representation To the World
+
 ## 
 ### Transcript:
 Laura Laffrado: This is Laura Laffrado. I’m a Professor at Western Washington University and I’m gonna talk about how Pacific Northwest author, Ella Higginson, was so able to admire and be familiar with and write about Sehome Hill. Ella Higginson’s house was built on Sehome Hill, where Viking Commons, part of Western Washington University now stands. 
