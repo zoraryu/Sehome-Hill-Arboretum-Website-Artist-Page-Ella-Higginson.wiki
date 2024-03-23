@@ -32,10 +32,9 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 
 ***
 
-Click to read the poems that Ella Higginson was inspired by Sehome Hill
-[Click to read about Ella Higginson’s Sehome Hill Poem: “A White Night”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.di4ohcevw0zp)
+## Click to read the poems that Ella Higginson was inspired by Sehome Hill
 
-Click to read about Ella Higginson's Sehome Hill Poem: "A White Night"
+[Click to read about Ella Higginson's Sehome Hill Poem: "A White Night"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/wiki/Ella-Higginson's-Sehome-Hill-Poem:-%22A-White-Night%22)
 
 [Click to read about Ella Higginson’s Sehome Hill Poem: “Midnight on Brooklyn Bridge”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.vne3ebo2d9or)
 
