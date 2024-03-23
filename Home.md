@@ -5,7 +5,7 @@
 
 https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/d7051cf2-6c4a-4347-beee-03a153ec09ac
 
-Transcript:
+### Transcript:
 Laura Laffrado: 
 This is Laura Laffrado, Professor of English at Western Washington University. I’m going to give a brief introduction to Pacific Northwest author, Ella Higginson. 
 
@@ -28,3 +28,24 @@ The reason that Pacific Northwest author, Ella Higginson, is important when we t
 She writes about the beauty of Sehome Hill before there are many homes on it. She writes about Sehome Hill before Western Washington University even exists. She writes about Sehome Hill when Settler Colonialists are setting the trees on fire on Sehome Hill at night, and burning all the trees down so that they could clear more land.
 
 We know in the twenty-first century that these things happened on Sehome Hill. But it is only through Ella Higginson’s writing that we can actually see the history of Sehome Hill, stage by stage, and watch as it becomes a different part of a different community as time goes on.
+
+## [Click to learn about Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
+
+# Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
+## Spring Poems:
+### [Click to Read “When the Birds Go North Again” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/when-birds-go-north-again/)
+### [Click to Read “April” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/april_6/)
+### [Click to Read “The Coming of Spring” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-coming-of-spring_21/)
+ 
+## Summer Poems: 
+### [Click to Read “In the Marsh” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/in-marsh/)
+### [Click to Read “Night” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/night/)
+ 
+## Fall Poems: 
+### [Click to Read “An Autumn Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/an-autumn-day/)
+### [Click to Read “A Perfect Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/a-perfect-day/)
+### [Click to Read “The Sweet, Low Speech of the Rain” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-sweet-low-speech-of-rain/)
+
+
+## Winter Poems:
+### [Click to Read "The Snow" | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-snow/)
