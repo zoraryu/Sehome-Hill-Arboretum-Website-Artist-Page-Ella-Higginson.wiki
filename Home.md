@@ -42,6 +42,8 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 
 [Click to read about Ella Higginson’s Sehome Hill Poem: “The Awakening”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.q4aoakb1lif4)
 
+[Click to listen to Ella Higginson's Most Famous Poem: "Four-Leaf Clover"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/wiki/Ella-Higginson's-Most-Famous-Poem-%22Four%E2%80%90Leaf-Clover%22)
+
 
 ***
 
