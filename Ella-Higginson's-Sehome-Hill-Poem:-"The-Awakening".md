@@ -16,6 +16,8 @@ By the beginning of the twentieth century, Ella Higginson had suffered the loss 
 
 ## “The Awakening”
 
+Alternative text: A flock of white seagulls flying above the Puget sea. The sea reflects the bright red sun rising above Sehome Hill in a violet sky. Rays of sunlight shine on the trees of Sehome Hill and across the sky. A single sparkling white spider thread attached to a tree trunk, flies in the wind. 
+
 [Click to listen to the poem reading of "The Awakening"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/e416413e-1ef0-4929-b3be-665eb2aa9d83)
 
 ### Transcript:
