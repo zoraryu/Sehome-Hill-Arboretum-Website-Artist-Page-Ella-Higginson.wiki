@@ -29,6 +29,9 @@ She writes about the beauty of Sehome Hill before there are many homes on it. Sh
 
 We know in the twenty-first century that these things happened on Sehome Hill. But it is only through Ella Higginson’s writing that we can actually see the history of Sehome Hill, stage by stage, and watch as it becomes a different part of a different community as time goes on.
 
+
+***
+
 Click to read the poems that Ella Higginson was inspired by Sehome Hill
 [Click to read about Ella Higginson’s Sehome Hill Poem: “A White Night”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.di4ohcevw0zp)
 
@@ -38,25 +41,28 @@ Click to read the poems that Ella Higginson was inspired by Sehome Hill
 
 [Click to read about Ella Higginson’s Sehome Hill Poem: “The Awakening”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.q4aoakb1lif4)
 
-More about Ella Higginson
 
-## [Click to learn about the Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
+***
+
+# More about Ella Higginson
+
+[Click to learn about the Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
 
 # Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
 ## Spring Poems:
-### [Click to Read “When the Birds Go North Again” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/when-birds-go-north-again/)
-### [Click to Read “April” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/april_6/)
-### [Click to Read “The Coming of Spring” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-coming-of-spring_21/)
+[Click to Read “When the Birds Go North Again” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/when-birds-go-north-again/)
+[Click to Read “April” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/april_6/)
+[Click to Read “The Coming of Spring” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-coming-of-spring_21/)
  
 ## Summer Poems: 
-### [Click to Read “In the Marsh” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/in-marsh/)
-### [Click to Read “Night” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/night/)
+[Click to Read “In the Marsh” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/in-marsh/)
+[Click to Read “Night” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/night/)
  
 ## Fall Poems: 
-### [Click to Read “An Autumn Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/an-autumn-day/)
-### [Click to Read “A Perfect Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/a-perfect-day/)
-### [Click to Read “The Sweet, Low Speech of the Rain” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-sweet-low-speech-of-rain/)
+[Click to Read “An Autumn Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/an-autumn-day/)
+[Click to Read “A Perfect Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/a-perfect-day/)
+[Click to Read “The Sweet, Low Speech of the Rain” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-sweet-low-speech-of-rain/)
 
 
 ## Winter Poems:
-### [Click to Read "The Snow" | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-snow/)
+[Click to Read "The Snow" | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-snow/)
