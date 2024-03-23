@@ -50,17 +50,17 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 
 ***
 
-# More about Ella Higginson
+## More about Ella Higginson
 
 [Click to learn about the Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
 
-# Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
-## Spring Poems:
+## Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
+### Spring Poems:
 [Click to Read “When the Birds Go North Again” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/when-birds-go-north-again/)
 [Click to Read “April” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/april_6/)
 [Click to Read “The Coming of Spring” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-coming-of-spring_21/)
  
-## Summer Poems: 
+### Summer Poems: 
 [Click to Read “In the Marsh” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/in-marsh/)
 [Click to Read “Night” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/night/)
  
@@ -70,5 +70,5 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 [Click to Read “The Sweet, Low Speech of the Rain” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-sweet-low-speech-of-rain/)
 
 
-## Winter Poems:
+### Winter Poems:
 [Click to Read "The Snow" | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-snow/)
