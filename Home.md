@@ -18,9 +18,9 @@ The house that they built on Sehome Hill meant that Higginson was able to ride h
 
 https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/d4bc20da-45ae-4c89-91af-1c7d35710f58
 
-### Transcript of "How did Sehome Hill inspire Ella HIgginson":
+### Transcript of "How did Sehome Hill inspire Ella Higginson":
 
-Laura Laffrado: T
+Laura Laffrado: 
 
 his is Laura Laffrado. I’m a Professor at Western Washington University and I’m gonna talk about how Pacific Northwest author, Ella Higginson, was so able to admire and be familiar with and write about Sehome Hill. Ella Higginson’s house was built on Sehome Hill, where Viking Commons, part of Western Washington University now stands. 
 
@@ -64,7 +64,7 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 [Click to Read “In the Marsh” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/in-marsh/)
 [Click to Read “Night” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/night/)
  
-## Fall Poems: 
+### Fall Poems: 
 [Click to Read “An Autumn Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/an-autumn-day/)
 [Click to Read “A Perfect Day” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/a-perfect-day/)
 [Click to Read “The Sweet, Low Speech of the Rain” | Ella Higginson (wwu.edu)](https://wp.wwu.edu/ellahigginson/the-sweet-low-speech-of-rain/)
