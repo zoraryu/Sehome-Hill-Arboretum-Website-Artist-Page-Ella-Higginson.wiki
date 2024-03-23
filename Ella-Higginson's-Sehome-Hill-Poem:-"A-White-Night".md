@@ -1,6 +1,8 @@
 # Ella Higginson's Sehome Hill Poem: "A White Night"
 ## Introduction to “A White Night”
 
+Alternative text: The night sky glitters with millions of stars above the green field of clovers and trees. The moon rises at the top of Sehome Hill.
+
 [Click to listen to why Ella Higginson wrote "A White Night"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/cf89c355-5b19-4538-9459-73151d772895)
 
 
@@ -23,6 +25,8 @@ This is Laura Laffrado, Professor of English at Western Washington University. I
 
 A White Night.
 
+
+***
 
 The moon burns on the brow of Sehome hill,
 
