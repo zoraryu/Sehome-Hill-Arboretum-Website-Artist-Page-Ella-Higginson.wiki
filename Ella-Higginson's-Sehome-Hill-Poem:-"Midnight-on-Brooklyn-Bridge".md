@@ -1,4 +1,5 @@
 # Ella Higginson's Sehome Hill Poem: "Midnight on Brooklyn Bridge"
+
 ## Introduction to “Midnight on Brooklyn Bridge”
 
 [Click to listen why Ella Higginson wrote "Midnight on Brooklyn Bridge"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/2a0fa405-7b17-4bf6-8402-a25a7ce50d43)
@@ -15,6 +16,8 @@ While they were on this trip, they visited New York City, and went to see Brookl
 
 ## “Midnight on Brooklyn Bridge”
 
+Alternative text: The silhouette of a bird flying over the Puget Sea at night. The sea's waves reflect the sky and the dome of Sehome Hill's dark forests. The full moon rises from the top of Sehome Hill, illuminating the night sky and sea.
+
 [Click to listen to the poem reading of "Midnight on Brooklyn Bridge"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/c9a843db-16ce-4ec3-97ee-d3cab9bb64d0)
 
 
@@ -25,6 +28,9 @@ Laura Laffrado:
 This is Laura Laffrado, Professor of English at Western Washington University. I’m going to read a poem called, “Midnight on Brooklyn Bridge” by Pacific Northwest author, Ella Higginson. 
 
 Midnight on Brooklyn Bridge.
+
+***
+
 
 Ah, me! I know how large and cool and white 
 
