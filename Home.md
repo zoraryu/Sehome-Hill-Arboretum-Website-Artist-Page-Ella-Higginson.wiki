@@ -29,7 +29,7 @@ She writes about the beauty of Sehome Hill before there are many homes on it. Sh
 
 We know in the twenty-first century that these things happened on Sehome Hill. But it is only through Ella Higginson’s writing that we can actually see the history of Sehome Hill, stage by stage, and watch as it becomes a different part of a different community as time goes on.
 
-## [Click to learn about Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
+## [Click to learn about the Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
 
 # Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
 ## Spring Poems:
