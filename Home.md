@@ -29,6 +29,17 @@ She writes about the beauty of Sehome Hill before there are many homes on it. Sh
 
 We know in the twenty-first century that these things happened on Sehome Hill. But it is only through Ella Higginson’s writing that we can actually see the history of Sehome Hill, stage by stage, and watch as it becomes a different part of a different community as time goes on.
 
+Click to read the poems that Ella Higginson was inspired by Sehome Hill
+[Click to read about Ella Higginson’s Sehome Hill Poem: “A White Night”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.di4ohcevw0zp)
+
+[Click to read about Ella Higginson’s Sehome Hill Poem: “Midnight on Brooklyn Bridge”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.vne3ebo2d9or)
+
+[Click to read about Ella Higginson’s Sehome Hill Poem: “To Leaving for Sweden”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.ggw7uaxd7018)
+
+[Click to read about Ella Higginson’s Sehome Hill Poem: “The Awakening”](https://docs.google.com/document/d/1Xy-bkLrqei5f9S_7WT1VP-jPOxS9jLmvxuyh3reiCs8/edit#heading=h.q4aoakb1lif4)
+
+More about Ella Higginson
+
 ## [Click to learn about the Ella Higginson Recovery Project on the Ella Higginson Website](https://wp.wwu.edu/ellahigginson/)
 
 # Click the links below to read more Sehome Hill poems from the Official Ella Higginson Website
