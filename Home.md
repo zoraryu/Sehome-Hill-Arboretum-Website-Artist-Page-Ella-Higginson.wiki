@@ -40,7 +40,7 @@ We know in the twenty-first century that these things happened on Sehome Hill. B
 
 [Click to read about Ella Higginson’s Sehome Hill Poem: “To Leaving for Sweden”](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/wiki/Ella-Higginson's-Sehome-Hill-Poem:-%22To-One-Leaving-For-Sweden%22)
 
-[Click to read about Ella Higginson’s Sehome Hill Poem: “The Awakening”]()
+[Click to read about Ella Higginson’s Sehome Hill Poem: “The Awakening”](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/wiki/Ella-Higginson's-Sehome-Hill-Poem:-%22The-Awakening%22)
 
 [Click to listen to Ella Higginson's Most Famous Poem: "Four-Leaf Clover"](https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/wiki/Ella-Higginson's-Most-Famous-Poem-%22Four%E2%80%90Leaf-Clover%22)
 
