@@ -24,9 +24,12 @@ Laura Laffrado:
 
 This is Laura Laffrado, Professor of English at Western Washington University. I’m going to read a poem called, “The Awakening” by Pacific Northwest author, Ella Higginson. 
 
+***
+
 The Awakening.
 
 ***
+
 
 I will take heart again; the spring 
 
