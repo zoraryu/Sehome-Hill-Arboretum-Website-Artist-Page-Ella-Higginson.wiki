@@ -15,6 +15,8 @@ At the turn into the twentieth century, one of Ella Higginson’s very close   f
 
 “To One Leaving For Sweden”
 
+Alternative text: A window view of Sehome Hill's starry night sky.
+
 [Click to listen to the poem reading of "To One Leaving For Sweden"](https://youtu.be/H9UDrOPuw9Y)
 
 ### Transcript:
