@@ -1,7 +1,9 @@
 # Welcome to the Sehome Hill Arboretum Website Artist Page about Ella Higginson!
-https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/ec9f26b1-4272-42ec-b290-f57c8a80bf5b
+
 
 ## Who is Ella Higginson?
+
+https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/d7051cf2-6c4a-4347-beee-03a153ec09ac
 
 Transcript:
 Laura Laffrado: 
@@ -14,8 +16,7 @@ The house that they built on Sehome Hill meant that Higginson was able to ride h
 
 ##  How did Sehome Hill inspire Ella Higginson? 
 
-https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/8dd41819-9941-421e-88fd-2c4ff7a04e33
-
+https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higginson/assets/161754593/d4bc20da-45ae-4c89-91af-1c7d35710f58
 
 ### Transcript:
 Laura Laffrado: This is Laura Laffrado. I’m a Professor at Western Washington University and I’m gonna talk about how Pacific Northwest author, Ella Higginson, was so able to admire and be familiar with and write about Sehome Hill. Ella Higginson’s house was built on Sehome Hill, where Viking Commons, part of Western Washington University now stands. 
