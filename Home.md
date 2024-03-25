@@ -22,7 +22,7 @@ https://github.com/zoraryu/Sehome-Hill-Arboretum-Website-Artist-Page-Ella-Higgin
 
 Laura Laffrado: 
 
-his is Laura Laffrado. I’m a Professor at Western Washington University and I’m gonna talk about how Pacific Northwest author, Ella Higginson, was so able to admire and be familiar with and write about Sehome Hill. Ella Higginson’s house was built on Sehome Hill, where Viking Commons, part of Western Washington University now stands. 
+This is Laura Laffrado. I’m a Professor at Western Washington University and I’m gonna talk about how Pacific Northwest author, Ella Higginson, was so able to admire and be familiar with and write about Sehome Hill. Ella Higginson’s house was built on Sehome Hill, where Viking Commons, part of Western Washington University now stands. 
 
 Her house was three stories high. It was 400 feet above sea level and so her windows, her Bay windows, looked right out on Puget Sound. At the other side of her house, her windows looked right out on Sehome Hill. And for the longest time there weren’t any other buildings or houses there. And even when the building that is now known as Old Main is first constructed, it is the sole building on campus for quite a few years. So Ella Higginson pretty much, no matter where she was in her beautiful house, could look out over Puget Sound or could walk to the other end of her house and look out at Sehome hill.
 
